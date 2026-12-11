@@ -97,6 +97,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Personio Agentic Access](https://apis.io/agentic-access/personio/personio-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [AbsencePeriod](https://apis.io/schemas/personio/personio-absence-period/)
+- [Person](https://apis.io/schemas/personio/personio-person/)
+- [PersonCreate](https://apis.io/schemas/personio/personio-person-create/)
+- [PersonList](https://apis.io/schemas/personio/personio-person-list/)
+- [Project](https://apis.io/schemas/personio/personio-project/)
+- [Webhook](https://apis.io/schemas/personio/personio-webhook/)
+- [WebhookCreate](https://apis.io/schemas/personio/personio-webhook-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Personio Context](https://apis.io/jsonld/personio/personio-context/)
+
 #### Collections (6)
 
 Postman and Open Collection request collections.
@@ -107,6 +125,22 @@ Postman and Open Collection request collections.
 - [Personio Public API v2 Absence Periods Persons API](https://apis.io/collections/personio/open-personio-persons-api/)
 - [Personio Public API v2 Absence Periods Projects API](https://apis.io/collections/personio/open-personio-projects-api/)
 - [Personio Public API v2 Absence Periods Webhooks API](https://apis.io/collections/personio/open-personio-webhooks-api/)
+
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Personio Absence Periods Api Phrasing Overlay](https://apis.io/overlays/personio/personio-absence-periods-api-phrasing-overlay/)
+- [Personio Auth Api Phrasing Overlay](https://apis.io/overlays/personio/personio-auth-api-phrasing-overlay/)
+- [Personio Persons Api Phrasing Overlay](https://apis.io/overlays/personio/personio-persons-api-phrasing-overlay/)
+- [Personio Projects Api Phrasing Overlay](https://apis.io/overlays/personio/personio-projects-api-phrasing-overlay/)
+- [Personio Webhooks Api Phrasing Overlay](https://apis.io/overlays/personio/personio-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Personio API Rules](https://apis.io/rules/personio/personio-rules/)
 
 #### Security (3)
 
@@ -123,22 +157,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.personio.com)
 - [Documentation](https://developer.personio.de/)
 - [Pricing](https://www.personio.com/pricing/)
+- [Compliance](https://trust.personio.com/)
 - [GitHub](https://github.com/personio)
 
 ## API Evangelist rating
 
-**Kin Score 27.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 31.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 49.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 26.3 |
+| Contract quality | 55.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 27.4 |
+| Access clarity | 21.3 |
 
-**Agent readiness 41.8** — agent-ready (gated down from agent-native)
+**Agent readiness 41.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,8 +198,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Employment & Payroll
+**Regulatory alignment 10.8** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/personio/](https://apis.io/providers/personio/).
 
