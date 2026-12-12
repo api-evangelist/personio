@@ -72,7 +72,7 @@ Personio is a European HR management and recruiting platform serving small and m
 
 Everything profiled for Personio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/personio/](https://apis.io/providers/personio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (15)
 
 - [Personio Public API v2](https://apis.io/apis/personio/public-api-v2/) — Next-generation REST API with OAuth 2.0 Client Credentials Grant authentication. Token endpoint POST /v2/auth/token returns access tokens used as Bearer…
 - [Personio Absence Periods API](https://apis.io/apis/personio/personio-absence-periods-api/) — Manage absence periods.
@@ -80,10 +80,25 @@ Everything profiled for Personio is published on APIs.io rather than in this rep
 - [Personio Persons API](https://apis.io/apis/personio/personio-persons-api/) — Manage person (employee) records.
 - [Personio Projects API](https://apis.io/apis/personio/personio-projects-api/) — Read project definitions.
 - [Personio Webhooks API](https://apis.io/apis/personio/personio-webhooks-api/) — Manage event webhook subscriptions.
+- [Personio Absences API](https://apis.io/apis/personio/personio-absences-api/) — The Absences API from Personio, for absences.
+- [Personio Application API](https://apis.io/apis/personio/personio-application-api/) — The Application API from Personio, for application.
+- [Personio Application Documents API](https://apis.io/apis/personio/personio-application-documents-api/) — The Application Documents API from Personio, for application documents.
+- [Personio Attendances API](https://apis.io/apis/personio/personio-attendances-api/) — The Attendances API from Personio, for attendances.
+- [Personio Custom Reports API](https://apis.io/apis/personio/personio-custom-reports-api/) — The Custom Reports API from Personio, for custom reports.
+- [Personio [DEPRECATED] Applicant API](https://apis.io/apis/personio/personio-deprecated-applicant-api/) — The [DEPRECATED] Applicant API from Personio, for [deprecated] applicant.
+- [Personio Documents API](https://apis.io/apis/personio/personio-documents-api/) — The Documents API from Personio, for documents.
+- [Personio Employees API](https://apis.io/apis/personio/personio-employees-api/) — The Employees API from Personio, for employees.
+- [Personio XML API](https://apis.io/apis/personio/personio-xml-api/) — The XML API from Personio, for xml.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Personio Webhooks](https://apis.io/asyncapis/personio/personio-webhooks/)
 
 #### MCP servers (1)
 
@@ -97,11 +112,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Personio Agentic Access](https://apis.io/agentic-access/personio/personio-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
 - [AbsencePeriod](https://apis.io/schemas/personio/personio-absence-period/)
+- [Request Authentication Token response](https://apis.io/schemas/personio/personio-authentication-token-response/)
 - [Person](https://apis.io/schemas/personio/personio-person/)
 - [PersonCreate](https://apis.io/schemas/personio/personio-person-create/)
 - [PersonList](https://apis.io/schemas/personio/personio-person-list/)
@@ -149,6 +165,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Personio Authentication](https://apis.io/security/personio/personio-authentication/)
 - [Personio Domain Security](https://apis.io/security/personio/personio-domain-security/)
 - [Personio Trust Center](https://apis.io/security/personio/personio-trust-center/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Personio Rate Limits](https://apis.io/rate-limits/personio/personio-rate-limits/)
 
 ## Where to find this API
 
